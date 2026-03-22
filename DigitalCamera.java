@@ -1,0 +1,3 @@
+class DigitalCamera extends Camera {
+
+}

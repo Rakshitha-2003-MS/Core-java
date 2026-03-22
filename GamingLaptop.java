@@ -1,0 +1,3 @@
+class GamingLaptop extends Laptop {
+
+}

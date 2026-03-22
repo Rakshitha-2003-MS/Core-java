@@ -1,0 +1,3 @@
+class HighSchool extends School {
+
+}

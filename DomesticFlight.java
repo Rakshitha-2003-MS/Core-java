@@ -1,0 +1,3 @@
+class DomesticFlight extends Flight {
+
+}

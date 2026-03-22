@@ -1,0 +1,3 @@
+class HomeTank extends WaterTank {
+
+}

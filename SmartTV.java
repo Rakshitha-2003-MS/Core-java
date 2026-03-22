@@ -1,0 +1,3 @@
+class SmartTV extends TV {
+
+}

@@ -1,0 +1,3 @@
+class CityBus extends Bus {
+
+}

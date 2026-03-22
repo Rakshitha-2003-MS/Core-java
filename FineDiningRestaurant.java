@@ -1,0 +1,3 @@
+class FineDiningRestaurant extends Restaurant {
+
+}

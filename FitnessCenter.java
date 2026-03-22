@@ -1,0 +1,3 @@
+class FitnessCenter extends Gym {
+
+}

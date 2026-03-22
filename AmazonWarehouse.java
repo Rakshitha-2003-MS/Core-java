@@ -1,0 +1,3 @@
+class AmazonWarehouse extends Warehouse {
+
+}

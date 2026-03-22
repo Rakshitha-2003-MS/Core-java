@@ -1,0 +1,3 @@
+class DoubleDoorRefrigerator extends Refrigerator {
+
+}

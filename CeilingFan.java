@@ -1,0 +1,3 @@
+class CeilingFan extends Fan {
+
+}

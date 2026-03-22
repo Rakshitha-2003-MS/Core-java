@@ -1,0 +1,3 @@
+class OnlineRestaurant extends RestaurantOrder {
+
+}

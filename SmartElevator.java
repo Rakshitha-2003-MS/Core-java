@@ -1,0 +1,3 @@
+class SmartElevator extends Elevator {
+
+}

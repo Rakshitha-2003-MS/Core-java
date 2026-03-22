@@ -1,0 +1,3 @@
+class AutomaticWashingMachine extends WashingMachine {
+
+}

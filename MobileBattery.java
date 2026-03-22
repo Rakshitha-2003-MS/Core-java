@@ -1,0 +1,3 @@
+class MobileBattery extends Battery {
+
+}

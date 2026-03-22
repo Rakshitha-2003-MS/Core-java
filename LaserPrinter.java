@@ -1,0 +1,3 @@
+class LaserPrinter extends Printer {
+
+}

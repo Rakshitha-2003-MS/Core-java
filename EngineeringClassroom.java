@@ -1,0 +1,3 @@
+class EngineeringClassroom extends Classroom {
+
+}

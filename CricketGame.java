@@ -1,0 +1,3 @@
+class CricketGame extends Game {
+
+}

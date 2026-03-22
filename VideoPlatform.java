@@ -1,0 +1,3 @@
+class VideoPlatform extends StreamingService {
+
+}

@@ -1,0 +1,4 @@
+class SmartDoor extends Door {
+
+}
+

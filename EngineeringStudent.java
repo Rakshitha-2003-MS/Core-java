@@ -1,0 +1,3 @@
+class EngineeringStudent extends Student {
+
+}
