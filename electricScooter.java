@@ -1,3 +1,0 @@
-class electricScooter extends Vehicle {
-
-}

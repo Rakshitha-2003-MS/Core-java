@@ -1,3 +1,0 @@
-class BluetoothSpeaker extends Speaker {
-
-}

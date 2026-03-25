@@ -1,3 +1,0 @@
-class MultiSpecialityHospital extends Hospital {
-
-}

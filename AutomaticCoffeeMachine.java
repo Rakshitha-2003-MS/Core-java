@@ -1,3 +1,0 @@
-class AutomaticCoffeeMachine extends CoffeeMachine {
-
-}

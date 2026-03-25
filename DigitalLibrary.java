@@ -1,3 +1,0 @@
-class DigitalLibrary extends Library {
-
-}

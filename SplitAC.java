@@ -1,3 +1,0 @@
-class SplitAC extends AC {
-
-}

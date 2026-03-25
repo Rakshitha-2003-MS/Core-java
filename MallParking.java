@@ -1,3 +1,0 @@
-class MallParking extends ParkingLot {
-
-}

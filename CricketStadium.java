@@ -1,3 +1,0 @@
-class CricketStadium extends Stadium {
-
-}

@@ -1,3 +1,0 @@
-class MobileProduct extends Product {
-
-}

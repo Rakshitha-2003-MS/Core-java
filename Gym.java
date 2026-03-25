@@ -1,16 +1,29 @@
 class Gym {
-
-    int activeMembers;
-
-    public int getActiveMembers() {
-        return activeMembers;
-    }
-
-    public void joinMembers(int membersJoined) {
-        activeMembers = activeMembers + membersJoined;
-    }
-
-    public void cancelMembership(int membersLeft) {
-        activeMembers = activeMembers - membersLeft;
-    }
+	
+	private String equipments[] = new String[16];   
+	int index;
+	
+	public boolean addEquipment(String equipment){
+		boolean isEquipmentAdded = false;
+		
+		if(equipment != null && !equipment.isEmpty()){
+		
+		equipments[index] = equipment;
+		index++;
+		
+		isEquipmentAdded = true;
+		
+	}
+	else{
+		System.out.println(equipment+ "Equipment not found!!");
+	}
+	
+	return isEquipmentAdded;
+	}
+	
+	public void getEquipments(){
+		for(String equipment : equipments){
+			System.out.println(equipment);
+		}
+	}
 }

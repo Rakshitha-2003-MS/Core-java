@@ -1,4 +1,0 @@
-class SuperMarket extends Shop {
-
-}
-

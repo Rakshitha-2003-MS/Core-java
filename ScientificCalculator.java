@@ -1,3 +1,0 @@
-class ScientificCalculator extends Calculator {
-
-}

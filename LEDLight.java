@@ -1,3 +1,0 @@
-class LEDLight extends Light {
-
-}

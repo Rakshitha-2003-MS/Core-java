@@ -1,3 +1,0 @@
-class WiFiRouter extends Router {
-
-}

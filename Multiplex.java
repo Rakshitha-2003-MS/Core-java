@@ -1,3 +1,0 @@
-class Multiplex extends CinemaHall {
-
-}

@@ -1,3 +1,0 @@
-class SavingAccount extends BankAccount{
-
-}

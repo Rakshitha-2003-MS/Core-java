@@ -1,3 +1,0 @@
-class DairyFarm extends Farm {
-
-}

@@ -1,3 +1,0 @@
-class HighSchool extends School {
-
-}

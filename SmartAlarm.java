@@ -1,3 +1,0 @@
-class SmartAlarm extends Alarm {
-
-}

@@ -1,3 +1,0 @@
-class ExpressTrain extends Train {
-
-}

@@ -1,3 +1,0 @@
-class PremiumLocker extends BankLocker {
-
-}

@@ -1,3 +1,0 @@
-class SportsBike extends Bike {
-
-}

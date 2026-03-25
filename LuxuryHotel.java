@@ -1,3 +1,0 @@
-class LuxuryHotel extends Hotel {
-
-}

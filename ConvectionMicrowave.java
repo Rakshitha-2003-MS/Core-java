@@ -1,3 +1,0 @@
-class ConvectionMicrowave extends Microwave {
-
-}

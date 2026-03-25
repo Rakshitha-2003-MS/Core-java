@@ -1,3 +1,0 @@
-class Developer extends Employee {
-
-}

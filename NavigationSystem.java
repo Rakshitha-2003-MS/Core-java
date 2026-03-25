@@ -1,3 +1,0 @@
-class NavigationSystem extends GPS {
-
-}

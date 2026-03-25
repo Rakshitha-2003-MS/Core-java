@@ -1,4 +1,0 @@
-class DigitalWallet extends Wallet {
-
-}
-
