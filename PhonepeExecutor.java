@@ -1,6 +1,6 @@
 class PhonepeExecutor {
 
-	public static void main(String[] args){
+	public static void main(String[] payment){
 	
 		Phonepe phonepe = new Phonepe();
 		
@@ -32,6 +32,24 @@ class PhonepeExecutor {
 		phonepe.addInsuranceName("Pet Insurance");
 		phonepe.addInsuranceName("Super Top Up Health Insurance");
 
+		phonepe.getInsuranceNames();
+		
+		int insuranceByIndex = 15;
+		String insurance1 = phonepe.getInsuranceNameByIndex(insuranceByIndex);
+		System.out.println("\nThe insurance in index " + insuranceByIndex + " is: " + insurance1);
+		
+		String indexByInsurance = "Life Insurance";
+		int index = phonepe.getIndexByInsuranceName(indexByInsurance);
+		System.out.println("\nThe index of " + indexByInsurance + " is: " + index);
+		
+		boolean updatedInsurance = phonepe.updateInsuranceName("Health Insurance", "Premium Health Insurance");
+		System.out.println("\nThe updated insurance is: " + updatedInsurance);
+		
+		phonepe.getInsuranceNames();
+		
+		boolean deletedInsurance = phonepe.deleteInsuranceName("Pet Insurance");
+		System.out.println("\nThe deleted insurance is: " + deletedInsurance);
+		
 		phonepe.getInsuranceNames();
 	}
 }

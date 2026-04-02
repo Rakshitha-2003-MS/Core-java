@@ -8,22 +8,104 @@ class Architect {
 		
 		if(interiorDesignName != null && !interiorDesignName.isEmpty()){
 		
-		interiorDesignNames[index] = interiorDesignName;
-		index++;
+			interiorDesignNames[index] = interiorDesignName;
+			index++;
+			
+			isDesignAdded = true;
+		}
+		else{
+			System.out.println(interiorDesignName+ " Interior design name not found!!");
+		}
 		
-		isDesignAdded = true;
-		
-	}
-	else{
-		System.out.println(interiorDesignName+ "Interior design name not found!!");
-	}
-	
-	return isDesignAdded;
+		return isDesignAdded;
 	}
 	
 	public void getInteriorDesignNames(){
 		for(String interiorDesignName : interiorDesignNames){
-			System.out.println(interiorDesignName);
+			if(interiorDesignName != null){
+				System.out.println(interiorDesignName);
+			}
 		}
+	}
+	
+	public String getInteriorDesignByIndex(int index){
+		String design = null;
+		
+		if(index < interiorDesignNames.length){
+			design = interiorDesignNames[index];
+		}
+		else{
+			System.out.println("Index value not found " + index);
+		}
+		
+		return design;
+	}
+	
+	public int getIndexByInteriorDesignName(String designName){
+		
+		int index = 0;
+		
+		for(String name : interiorDesignNames){
+			if(designName != null && !designName.isEmpty()){
+				
+				if(name != designName){
+					index++;
+				}
+				else{
+					break;
+				}
+			}
+			else{
+				System.out.println("Interior design name not found " + designName);
+			}
+		}
+		
+		return index;
+	}
+	
+	public boolean updateInteriorDesign(String existingName, String updatedName){
+		boolean isUpdated = false;
+		
+		for(int index = 0; index < interiorDesignNames.length; index++){
+			
+			if(updatedName != null && !updatedName.isEmpty()){
+				
+				if(interiorDesignNames[index] == existingName){
+					interiorDesignNames[index] = updatedName;
+					isUpdated = true;
+				}
+			}
+		}
+		
+		if(isUpdated == false){
+			System.out.println(existingName + " not found");
+		}
+		
+		return isUpdated;
+	}
+	
+	public boolean deleteInteriorDesign(String designName){
+		boolean isDeleted = false;
+
+		for(int index = 0; index < interiorDesignNames.length; index++){
+			
+			if(designName != null && !designName.isEmpty()){
+				
+				if(interiorDesignNames[index] != null && interiorDesignNames[index] == designName){
+					interiorDesignNames[index] = null;
+					isDeleted = true;
+					break;
+				}
+			}
+			else{
+				System.out.println("Interior design name not found " + designName);
+			}
+		}
+
+		if(isDeleted == false){
+			System.out.println(designName + " not found");
+		}
+
+		return isDeleted;
 	}
 }

@@ -8,22 +8,103 @@ class Gym {
 		
 		if(equipment != null && !equipment.isEmpty()){
 		
-		equipments[index] = equipment;
-		index++;
+			equipments[index] = equipment;
+			index++;
+			
+			isEquipmentAdded = true;
+		}
+		else{
+			System.out.println(equipment+ " Equipment not found!!");
+		}
 		
-		isEquipmentAdded = true;
-		
-	}
-	else{
-		System.out.println(equipment+ "Equipment not found!!");
-	}
-	
-	return isEquipmentAdded;
+		return isEquipmentAdded;
 	}
 	
 	public void getEquipments(){
 		for(String equipment : equipments){
-			System.out.println(equipment);
+			if(equipment != null){
+				System.out.println(equipment);
+			}
 		}
+	}
+	
+	public String getEquipmentByIndex(int index){
+		String equipment = null;
+		
+		if(index < equipments.length){
+			equipment = equipments[index];
+		}
+		else{
+			System.out.println("Index not found: " + index);
+		}
+		
+		return equipment;
+	}
+	
+	public int getIndexByEquipment(String equipment){
+		
+		int index = 0;
+		
+		for(String name : equipments){
+			
+			if(equipment != null && !equipment.isEmpty()){
+				
+				if(name == equipment){
+					break;
+				}
+				index++;
+			}
+			else{
+				System.out.println("Equipment not found " + equipment);
+			}
+		}
+		
+		return index;
+	}
+	
+	public boolean updateEquipment(String existingName, String updatedName){
+		boolean isUpdated = false;
+		
+		for(int index = 0; index < equipments.length; index++){
+			
+			if(updatedName != null && !updatedName.isEmpty()){
+				
+				if(equipments[index] == existingName){
+					equipments[index] = updatedName;
+					isUpdated = true;
+				}
+			}
+		}
+		
+		if(isUpdated == false){
+			System.out.println(existingName + " not found");
+		}
+		
+		return isUpdated;
+	}
+	
+	public boolean deleteEquipment(String equipment){
+		boolean isDeleted = false;
+
+		for(int index = 0; index < equipments.length; index++){
+			
+			if(equipment != null && !equipment.isEmpty()){
+				
+				if(equipments[index] != null && equipments[index] == equipment){
+					equipments[index] = null;
+					isDeleted = true;
+					break;
+				}
+			}
+			else{
+				System.out.println("Equipment not found " + equipment);
+			}
+		}
+
+		if(isDeleted == false){
+			System.out.println(equipment + " not found");
+		}
+
+		return isDeleted;
 	}
 }

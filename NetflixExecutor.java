@@ -1,6 +1,6 @@
 class NetflixExecutor {
 
-	public static void main(String[] args){
+	public static void main(String[] series){
 	
 		Netflix netflix = new Netflix();
 		
@@ -22,6 +22,24 @@ class NetflixExecutor {
 		netflix.addWebSeries("Ozark 2");
 		netflix.addWebSeries("Better Call Saul 2");
 		netflix.addWebSeries("Game of Thrones 2");
+		
+		netflix.getWebSeries();
+		
+		int seriesByIndex = 9;
+		String series1 = netflix.getWebSeriesByIndex(seriesByIndex);
+		System.out.println("\nThe web series in index " + seriesByIndex + " is: " + series1);
+		
+		String indexBySeries = "Dark";
+		int index = netflix.getIndexByWebSeries(indexBySeries);
+		System.out.println("\nThe index of " + indexBySeries + " is: " + index);
+		
+		boolean updatedSeries = netflix.updateWebSeries("Dark", "Dark Season 1");
+		System.out.println("\nThe updated web series is: " + updatedSeries);
+		
+		netflix.getWebSeries();
+		
+		boolean deletedSeries = netflix.deleteWebSeries("Suits");
+		System.out.println("\nThe deleted web series is: " + deletedSeries);
 		
 		netflix.getWebSeries();
 	}

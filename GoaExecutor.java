@@ -1,27 +1,47 @@
 class GoaExecutor {
-    public static void main(String[] args) {
-        Goa goa = new Goa();
 
-        goa.addBeach("Calangute Beach");
-        goa.addBeach("Baga Beach");
-        goa.addBeach("Anjuna Beach");
-        goa.addBeach("Vagator Beach");
-        goa.addBeach("Candolim Beach");
-        goa.addBeach("Sinquerim Beach");
-        goa.addBeach("Colva Beach");
-        goa.addBeach("Benaulim Beach");
-        goa.addBeach("Cavelossim Beach");
-        goa.addBeach("Palolem Beach");
-        goa.addBeach("Morjim Beach");
-        goa.addBeach("Ashwem Beach");
-        goa.addBeach("Agonda Beach");
-        goa.addBeach("Varca Beach");
-        goa.addBeach("Majorda Beach");
-        goa.addBeach("Arpora Beach");
-        goa.addBeach("Tiracol Beach");
-        goa.addBeach("Caranzalem Beach");
-        goa.addBeach("Merces Beach");
+	public static void main(String[] args) {
+	
+		Goa goa = new Goa();
 
-        goa.getBeachNames();
-    }
+		goa.addBeach("Calangute Beach");
+		goa.addBeach("Baga Beach");
+		goa.addBeach("Anjuna Beach");
+		goa.addBeach("Vagator Beach");
+		goa.addBeach("Candolim Beach");
+		goa.addBeach("Sinquerim Beach");
+		goa.addBeach("Colva Beach");
+		goa.addBeach("Benaulim Beach");
+		goa.addBeach("Cavelossim Beach");
+		goa.addBeach("Palolem Beach");
+		goa.addBeach("Morjim Beach");
+		goa.addBeach("Ashwem Beach");
+		goa.addBeach("Agonda Beach");
+		goa.addBeach("Varca Beach");
+		goa.addBeach("Majorda Beach");
+		goa.addBeach("Arpora Beach");
+		goa.addBeach("Tiracol Beach");
+		goa.addBeach("Caranzalem Beach");
+		goa.addBeach("Merces Beach");
+
+		goa.getBeachNames();
+		
+		int beachByIndex = 9;
+		String beach1 = goa.getBeachByIndex(beachByIndex);
+		System.out.println("\nThe beach in index " + beachByIndex + " is: " + beach1);
+		
+		String indexByBeach = "Baga Beach";
+		int index = goa.getIndexByBeachName(indexByBeach);
+		System.out.println("\nThe index of " + indexByBeach + " is: " + index);
+		
+		boolean updatedBeach = goa.updateBeach("Calangute Beach", "Calangute Beach Goa");
+		System.out.println("\nThe updated beach is: " + updatedBeach);
+		
+		goa.getBeachNames();
+		
+		boolean deletedBeach = goa.deleteBeach("Anjuna Beach");
+		System.out.println("\nThe deleted beach is: " + deletedBeach);
+		
+		goa.getBeachNames();
+	}
 }

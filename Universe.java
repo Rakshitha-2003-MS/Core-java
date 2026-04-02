@@ -8,22 +8,104 @@ class Universe {
 		
 		if(galaxy != null && !galaxy.isEmpty()){
 		
-		galaxies[index] = galaxy;
-		index++;
+			galaxies[index] = galaxy;
+			index++;
+			
+			isGalaxyAdded = true;
+		}
+		else{
+			System.out.println(galaxy+ " Galaxy name not found!!");
+		}
 		
-		isGalaxyAdded = true;
-		
-	}
-	else{
-		System.out.println(galaxy+ "Galaxy name not found!!");
-	}
-	
-	return isGalaxyAdded;
+		return isGalaxyAdded;
 	}
 	
 	public void getGalaxies(){
 		for(String galaxy : galaxies){
-			System.out.println(galaxy);
+			if(galaxy != null){
+				System.out.println(galaxy);
+			}
 		}
+	}
+	
+	public String getGalaxyByIndex(int index){
+		String galaxy = null;
+		
+		if(index < galaxies.length){
+			galaxy = galaxies[index];
+		}
+		else{
+			System.out.println("Index value not found " + index);
+		}
+		
+		return galaxy;
+	}
+	
+	public int getIndexByGalaxyName(String galaxy){
+		
+		int index = 0;
+		
+		for(String name : galaxies){
+			if(galaxy != null && !galaxy.isEmpty()){
+				
+				if(name != galaxy){
+					index++;
+				}
+				else{
+					break;
+				}
+			}
+			else{
+				System.out.println("Galaxy name not found " + galaxy);
+			}
+		}
+		
+		return index;
+	}
+	
+	public boolean updateGalaxy(String existingName, String updatedName){
+		boolean isUpdated = false;
+		
+		for(int index = 0; index < galaxies.length; index++){
+			
+			if(updatedName != null && !updatedName.isEmpty()){
+				
+				if(galaxies[index] == existingName){
+					galaxies[index] = updatedName;
+					isUpdated = true;
+				}
+			}
+		}
+		
+		if(isUpdated == false){
+			System.out.println(existingName + " not found");
+		}
+		
+		return isUpdated;
+	}
+	
+	public boolean deleteGalaxy(String galaxy){
+		boolean isDeleted = false;
+
+		for(int index = 0; index < galaxies.length; index++){
+			
+			if(galaxy != null && !galaxy.isEmpty()){
+				
+				if(galaxies[index] != null && galaxies[index] == galaxy){
+					galaxies[index] = null;
+					isDeleted = true;
+					break;
+				}
+			}
+			else{
+				System.out.println("Galaxy name not found " + galaxy);
+			}
+		}
+
+		if(isDeleted == false){
+			System.out.println(galaxy + " not found");
+		}
+
+		return isDeleted;
 	}
 }
