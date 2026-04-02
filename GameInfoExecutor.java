@@ -1,6 +1,6 @@
 class GameInfoExecutor {
 
-    public static void main(String[] args) {
+    public static void main(String[] gaming) {
 
         GameInfo game1 = new GameInfo();
         game1.setGameId(9001);
