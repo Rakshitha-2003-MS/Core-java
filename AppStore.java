@@ -1,3 +1,0 @@
-class AppStore extends AppManager{
-
-}
